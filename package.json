@@ -1,0 +1,41 @@
+{
+  "name": "statement-etl-node-10693",
+  "version": "1.0.0",
+  "description": "对账单 ETL 系统 - 支持多家 CSV 适配、错误行旁路、分类规则和幂等导入",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest --config jest.config.js",
+    "test:watch": "jest --config jest.config.js --watch",
+    "lint": "eslint src/**/*.ts",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts"
+  },
+  "keywords": [
+    "etl",
+    "statement",
+    "bank",
+    "csv",
+    "sqlite",
+    "typescript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "better-sqlite3": "^9.4.3",
+    "csv-parser": "^3.0.0",
+    "fast-csv": "^5.0.1",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.9",
+    "@types/jest": "^29.5.14",
+    "@types/node": "^20.19.39",
+    "@types/uuid": "^9.0.8",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.4.9",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
